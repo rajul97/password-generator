@@ -1,6 +1,6 @@
 # Password Generator
 
-**A secure, configurable command-line password generator built on Python's `secrets` module, with unit tests.**
+A secure, configurable command-line password generator built on Python's `secrets` module, with unit tests.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![CSPRNG](https://img.shields.io/badge/Randomness-secrets_(CSPRNG)-2ea44f?style=flat-square)
@@ -41,7 +41,7 @@ generate_password(20, use_uppercase=True, use_digits=True, use_special_chars=Fal
 
 ## How strong is it?
 
-Entropy = length × log2(pool size). With all four character sets (94 symbols), a 16-character password carries about **105 bits** of entropy, well beyond practical brute force. NIST SP 800-63B recommends at least 8 characters for user-chosen passwords and supports much longer ones; for generated secrets, 16+ is a sensible default.
+Entropy = length × log2(pool size). With all four character sets (94 symbols), a 16-character password carries about 105 bits of entropy, well beyond practical brute force. NIST SP 800-63B recommends at least 8 characters for user-chosen passwords and supports much longer ones; for generated secrets, 16+ is a sensible default.
 
 ## Tests
 
@@ -71,4 +71,4 @@ password-generator/
 
 ---
 
-**[Rajul Gupta](https://github.com/rajul97)** · MSc Cybersecurity, UWTSD London
+[Rajul Gupta](https://github.com/rajul97) · MSc Cybersecurity, UWTSD London
